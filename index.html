@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML & CSS Quiz Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2>🎓 QuizMaster</h2>
+    <a class="active" href="#">🏠 Dashboard</a>
+    <a href="#quiz">📝 Start Quiz</a>
+    <a href="#topics">📚 Topics</a>
+    <a href="#about">ℹ About</a>
+  </aside>
+
+  <main class="main">
+    <header>
+      <div>
+        <h1>HTML & CSS Learning Dashboard</h1>
+        <p>Learn, Practice and Test Your Knowledge</p>
+      </div>
+      <div class="profile">👨‍🎓 Student</div>
+    </header>
+
+    <section class="welcome">
+      <h2>Welcome to HTML & CSS Quiz!</h2>
+      <p>Test your web development knowledge with 20 MCQ questions.</p>
+      <a href="#quiz" class="start-btn">Start Learning →</a>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card"><h3>20</h3><p>Total Questions</p></article>
+      <article class="stat-card"><h3>2</h3><p>Topics</p></article>
+      <article class="stat-card"><h3>20</h3><p>Maximum Score</p></article>
+    </section>
+
+    <section id="topics">
+      <h2>Learning Topics</h2>
+      <div class="topics">
+        <article class="topic-card">
+          <h3>🌐 HTML</h3>
+          <p>Learn webpage structure, tags, forms and links.</p>
+          <span>10 Questions</span>
+        </article>
+        <article class="topic-card">
+          <h3>🎨 CSS</h3>
+          <p>Learn selectors, layouts, styling and responsive design.</p>
+          <span>10 Questions</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="quiz" class="quiz-section">
+      <h2>📝 Multiple Choice Questions</h2>
+      <div class="quiz-info">
+        <span id="question-number">Question 1 of 20</span>
+        <span id="progress-text">5% Completed</span>
+      </div>
+      <div class="progress"><div id="progress-bar"></div></div>
+      <div class="question-box">
+        <h3 id="question">Loading question...</h3>
+        <div id="options"></div>
+      </div>
+      <div class="quiz-buttons">
+        <button id="previous" type="button">Previous</button>
+        <button id="next" type="button">Next →</button>
+        <button id="submit" type="button">Submit Quiz</button>
+      </div>
+      <div id="result" class="result" aria-live="polite"></div>
+    </section>
+
+    <footer id="about">
+      <p>© 2026 QuizMaster | HTML & CSS Learning Project</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
